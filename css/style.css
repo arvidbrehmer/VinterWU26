@@ -1,5 +1,130 @@
 /* Här skrivs all din CSS */
 
+/* färgerrrrrrrrrrrrrrrrrr */
+
+/* personal fav fonts:
+    amazdoom
+    horizon
+    buffied
+
+    blackletter
+    kingdom_hearts
+    legrunes
+    namistre
+    caledonia
+    sanguine
+    zeus
+
+ACCEPTABLE
+    death_mohawk
+
+
+     */
+
+/* custom fonts */
+
+@font-face {
+    font-family: amazdoom;
+    src: url(/fonts/amazdoom/AmazDooMLeft.ttf);
+
+}
+
+@font-face {
+    font-family: barbarian;
+    src: url(/fonts/barbarian/Barbarian.ttf);
+    
+}
+
+@font-face {
+    font-family: horizon;
+    src: url(/fonts/beside_horizon/Beside\ Horizon.otf);
+    
+}
+
+@font-face {
+    font-family: buffied;
+    src: url(/fonts/buffied/BUFFIED_.TTF);
+    
+}
+
+@font-face {
+    font-family: death_mohawk;
+    src: url(/fonts/death_mohawk/DeathMohawk_PERSONAL_USE_ONLY.otf);
+    
+}
+
+@font-face {
+    font-family: evanescent;
+    src: url(/fonts/evanescent/evanescent.ttf);
+    
+}
+
+@font-face {
+    font-family: faith;
+    src: url(/fonts/faith_collapsing/Faith\ Collapsing.ttf);
+    
+}
+
+@font-face {
+    font-family: gothix;
+    src: url(/fonts/gothix_fate/Gothix\ Fate.ttf);
+    
+}
+
+@font-face {
+    font-family: grinddeath;
+    src: url(/fonts/grindanddeath/GrindAndDeath_Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: blackletter;
+    src: url(/fonts/horst_blackletter/Horst\ Blackletter\ Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: kingdom_hearts;
+    src: url(/fonts/kingdom_hearts/Kingdom_Hearts_Font.ttf);
+    
+}
+
+@font-face {
+    font-family: legrunes;
+    src: url(/fonts/legendary_runes/Legendary\ Runes\ Free\ Trial.woff2);
+    
+}
+
+@font-face {
+    font-family: namistre;
+    src: url(/fonts/namistre/Namistre.ttf);
+    
+}
+
+@font-face {
+    font-family: caledonia;
+    src: url(/fonts/new_caledonia_gothic/New\ Caledonia\ Gothic.otf);
+    
+}
+
+@font-face {
+    font-family: sanguine;
+    src: url(/fonts/sanguine_frost/Sanguine\ Frost.ttf);
+    
+}
+
+@font-face {
+    font-family: scumz;
+    src: url(/fonts/scumz_metal/SCUMZ\ METAL.ttf);
+    
+}
+
+@font-face {
+    font-family: zeus;
+    src: url(/fonts/zeus_borne/Zeus\ Borne.otf);
+    
+}
+
 
 
 .container {
@@ -35,6 +160,19 @@ header {
     grid-area: hd;
     background-color: red;
     
+    
+
+}
+
+header h1 {
+
+    letter-spacing: 1rem;
+    font-family: death_mohawk;
+    
+    font-size: 4rem;
+    justify-content: center;
+    margin-top: 0px;
+    margin-left: 4.5rem;
 
 
 }
