@@ -125,13 +125,39 @@ ACCEPTABLE
     
 }
 
+@font-face {
+    font-family: ashborn;
+    src: url(/fonts/ashborn/Ashborn.otf);
+}
+
+@font-face {
+    font-family: bero;
+    src: url(/fonts/berosong/Berosong-Regular.ttf);
+}
+
+@font-face {
+    font-family: megas;
+    src: url(/fonts/megasord/Megasord-Regular.ttf);
+}
+
+@font-face {
+    font-family: morveth;
+    src: url(/fonts/morveth/Morveth.ttf);
+}
+
+:root {
+
+    --coal: black;
+
+}
+
 
 
 .container {
     /* background-image: url(/img/spotlight_straight.jpg); */
     /* background-position: cover; */
    
-
+    background-image: url(/img/spotlight_straight.jpg);
     display: grid;
     min-height: 100vh;
     min-width: 100vw;
@@ -158,35 +184,66 @@ ACCEPTABLE
 
 header {
     grid-area: hd;
-    background-color: red;
+    /* background-color: var(--coal); */
+    /* backdrop-filter: blur(30px); */
+    overflow: show;
+    opacity: 1.0;
+    filter: blur(0px);
+    border-radius: 50px;
+
+
+}
+    
+    
     
     
 
+
+
+#logo {
+
+
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    margin-top: -25px;
+    
+    
+    
+    
 }
 
 header h1 {
 
-    letter-spacing: 1rem;
-    font-family: death_mohawk;
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
     
-    font-size: 4rem;
+    font-size: 2rem;
     justify-content: center;
-    margin-top: 0px;
-    margin-left: 4.5rem;
+    margin-top: 20px;
+    margin-left: 7.5rem;
+    
 
 
 }
 
 nav {
     grid-area: nav;
-    background-color: blue;
+    background-color: var(--coal);
+    opacity: 0.3;
+    filter: blur(4px);
+    border-radius: 50px;
 
 
 }
 
 main {
     grid-area: main;
-    background-color: yellow;
+    background-color: var(--coal);
+    opacity: 0.3;
+    filter: blur(4px);
+    border-radius: 50px;
+    
     
 
 
@@ -194,7 +251,10 @@ main {
 
 footer {
     grid-area: footer;
-    background-color: green;
+    background-color: var(--coal);
+    opacity: 0.3;
+    filter: blur(4px);
+    border-radius: 50px;
 
 
 }
