@@ -1,7 +1,5 @@
 /* Här skrivs all din CSS */
 
-/* färgerrrrrrrrrrrrrrrrrr */
-
 /* personal fav fonts:
     amazdoom
     horizon
@@ -148,6 +146,12 @@ ACCEPTABLE
 :root {
 
     --coal: black;
+    --w: white;
+    --lablu: #23CDB9;
+    --ljuvablå: #52FFD7;
+    --roslila: #D372DB;
+    --lila: #A02DFE;
+    --orangutang: #FFAE04;
 
 }
 
@@ -158,6 +162,7 @@ ACCEPTABLE
     /* background-position: cover; */
    
     background-image: url(/img/spotlight_straight.jpg);
+    background-size: contain;
     display: grid;
     min-height: 100vh;
     min-width: 100vw;
@@ -170,14 +175,14 @@ ACCEPTABLE
     '. . . . . . .'
     '. . footer footer footer . .'
     ;
-    grid-template-columns: 5% 10% 10% 5% 55% 10% 5%;
+    grid-template-columns: 1fr 2fr 2fr 1fr 11fr 2fr 1fr;
     grid-template-rows:
     2%
     10%
     5%
     60%
     10%
-    15%
+    13%
     ;
 
 }
@@ -186,10 +191,12 @@ header {
     grid-area: hd;
     /* background-color: var(--coal); */
     /* backdrop-filter: blur(30px); */
-    overflow: show;
+
     opacity: 1.0;
-    filter: blur(0px);
+    backdrop-filter: blur(2px);
     border-radius: 50px;
+
+    
 
 
 }
@@ -204,9 +211,13 @@ header {
 
 
     position: absolute;
-    width: 125px;
-    height: 125px;
-    margin-top: -25px;
+    width: 250px;
+    height: 150px;
+    margin-top: -2rem;
+    margin-left: -50px;
+    filter: drop-shadow(4px);
+    
+    
     
     
     
@@ -221,8 +232,30 @@ header h1 {
     font-size: 2rem;
     justify-content: center;
     margin-top: 20px;
-    margin-left: 7.5rem;
+    margin-left: 9.5rem;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
     
+    
+    
+    a:link {
+        text-decoration: none;
+        color: var(--w);
+
+        
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
+    
+    a:visited {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
 
 
 }
@@ -233,6 +266,7 @@ nav {
     opacity: 0.3;
     filter: blur(4px);
     border-radius: 50px;
+    box-shadow: 0 0 15px var(--lablu);
 
 
 }
@@ -243,11 +277,16 @@ main {
     opacity: 0.3;
     filter: blur(4px);
     border-radius: 50px;
+    box-shadow: 0 0 15px var(--lablu);
     
     
-
-
 }
+
+main h1 {
+    /* filter: blur(0px); GÖR INGET BTW */
+    color: ffff; /* BARA FÖR ATT DEN INTE SKA SÄGA TILL MIG "DO NOT USE EMPTY RULESETS */
+}
+
 
 footer {
     grid-area: footer;
