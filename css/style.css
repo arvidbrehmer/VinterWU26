@@ -155,6 +155,12 @@ ACCEPTABLE
 
 }
 
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
 
 
 .container {
@@ -284,7 +290,8 @@ main {
 
 main h1 {
     /* filter: blur(0px); GÖR INGET BTW */
-    color: ffff; /* BARA FÖR ATT DEN INTE SKA SÄGA TILL MIG "DO NOT USE EMPTY RULESETS */
+    
+    filter: blur(0); /* BARA FÖR ATT DEN INTE SKA SÄGA TILL MIG "DO NOT USE EMPTY RULESETS */
 }
 
 
@@ -297,3 +304,21 @@ footer {
 
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
