@@ -181,7 +181,7 @@ ACCEPTABLE
     '. . . . . . .'
     '. . footer footer footer . .'
     ;
-    grid-template-columns: 1fr 2fr 2fr 1fr 11fr 2fr 1fr;
+    grid-template-columns: 1fr 2fr 2.5fr 0.5fr 11fr 2fr 1fr;
     grid-template-rows:
     2%
     10%
@@ -195,33 +195,71 @@ ACCEPTABLE
 
 header {
     grid-area: hd;
+    display: flex;
     /* background-color: var(--coal); */
     /* backdrop-filter: blur(30px); */
-
-    opacity: 1.0;
-    backdrop-filter: blur(2px);
+    /* opacity: 1.0; */
+    
+   
     border-radius: 50px;
+    position: relative;
+    
+    /* backdrop-filter: blur(2px);
+     */
+    
+    
 
     
 
 
 }
+
+.header-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
     
+}
     
+/* header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    filter: blur(30px);
+    box-shadow: 0 0 15px var(--lablu);
+    background-color: var(--coal);
+    z-index: 0;
+    border-radius: 50px;
     
-    
+}
+     */
 
 
 
 #logo {
 
-
+    
     position: absolute;
     width: 250px;
     height: 150px;
     margin-top: -2rem;
-    margin-left: -50px;
-    filter: drop-shadow(4px);
+    margin-left: -42px;
+    z-index: 10;
+    
+    /* filter: drop-shadow(4px); */
+    
+
     
     
     
@@ -238,9 +276,13 @@ header h1 {
     font-size: 2rem;
     justify-content: center;
     margin-top: 20px;
-    margin-left: 9.5rem;
+    margin-left: 155px;
     color: var(--lablu);
     text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    
+    
+    
     
     
     
@@ -268,41 +310,149 @@ header h1 {
 
 nav {
     grid-area: nav;
-    background-color: var(--coal);
-    opacity: 0.3;
-    filter: blur(4px);
+    display: flex;
     border-radius: 50px;
+    position: relative;
+    align-items: center;
+
+
+}
+
+.nav-bg {
+
+    filter: blur(3px);
     box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+    
+    
+}
+
+nav .a1 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 25px;
+    
+   
+    
+    
+
+
+}
+
+nav .a2 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 150px;
+    
+   
+    
+    
 
 
 }
 
 main {
     grid-area: main;
-    background-color: var(--coal);
-    opacity: 0.3;
-    filter: blur(4px);
     border-radius: 50px;
-    box-shadow: 0 0 15px var(--lablu);
+    position: relative;
+   
     
+    
+}
+
+.main-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+
+#bassquakebig {
+
+    width: 500px;
+    height: 250px;
+    margin-left: 175px;
     
 }
 
 main h1 {
-    /* filter: blur(0px); GÖR INGET BTW */
     
-    filter: blur(0); /* BARA FÖR ATT DEN INTE SKA SÄGA TILL MIG "DO NOT USE EMPTY RULESETS */
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+
+    font-size: 2rem;
+    justify-content: center;
+    
+    margin-left: 75px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    z-index: 1;
 }
 
+main h1 span {
+    opacity: 1;
+    font-family: arial, sans-serif;
+}
+
+main h2 {
+    
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+    
+    font-size: 1rem;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 75px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    z-index: 1;
+}
 
 footer {
     grid-area: footer;
+    border-radius: 50px 50px 0px 0px;
+    position: relative;
+
+
+}
+
+.footer-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
     background-color: var(--coal);
-    opacity: 0.3;
-    filter: blur(4px);
+    z-index: 0;
+    position: absolute;
     border-radius: 50px;
-
-
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
 }
 
 
