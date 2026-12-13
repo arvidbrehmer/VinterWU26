@@ -365,6 +365,21 @@ nav .a2 {
 
 }
 
+nav .a3 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 275px;
+    
+   
+    
+    
+
+
+}
+
 main {
     grid-area: main;
     border-radius: 50px;
