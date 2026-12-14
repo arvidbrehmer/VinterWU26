@@ -1,0 +1,497 @@
+/* Här skrivs all din CSS */
+
+/* personal fav fonts:
+    amazdoom
+    horizon
+    buffied
+
+    blackletter
+    kingdom_hearts
+    legrunes
+    namistre
+    caledonia
+    sanguine
+    zeus
+
+ACCEPTABLE
+    death_mohawk
+
+
+     */
+
+/* custom fonts */
+
+@font-face {
+    font-family: amazdoom;
+    src: url(/fonts/amazdoom/AmazDooMLeft.ttf);
+
+}
+
+@font-face {
+    font-family: barbarian;
+    src: url(/fonts/barbarian/Barbarian.ttf);
+    
+}
+
+@font-face {
+    font-family: horizon;
+    src: url(/fonts/beside_horizon/Beside\ Horizon.otf);
+    
+}
+
+@font-face {
+    font-family: buffied;
+    src: url(/fonts/buffied/BUFFIED_.TTF);
+    
+}
+
+@font-face {
+    font-family: death_mohawk;
+    src: url(/fonts/death_mohawk/DeathMohawk_PERSONAL_USE_ONLY.otf);
+    
+}
+
+@font-face {
+    font-family: evanescent;
+    src: url(/fonts/evanescent/evanescent.ttf);
+    
+}
+
+@font-face {
+    font-family: faith;
+    src: url(/fonts/faith_collapsing/Faith\ Collapsing.ttf);
+    
+}
+
+@font-face {
+    font-family: gothix;
+    src: url(/fonts/gothix_fate/Gothix\ Fate.ttf);
+    
+}
+
+@font-face {
+    font-family: grinddeath;
+    src: url(/fonts/grindanddeath/GrindAndDeath_Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: blackletter;
+    src: url(/fonts/horst_blackletter/Horst\ Blackletter\ Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: kingdom_hearts;
+    src: url(/fonts/kingdom_hearts/Kingdom_Hearts_Font.ttf);
+    
+}
+
+@font-face {
+    font-family: legrunes;
+    src: url(/fonts/legendary_runes/Legendary\ Runes\ Free\ Trial.woff2);
+    
+}
+
+@font-face {
+    font-family: namistre;
+    src: url(/fonts/namistre/Namistre.ttf);
+    
+}
+
+@font-face {
+    font-family: caledonia;
+    src: url(/fonts/new_caledonia_gothic/New\ Caledonia\ Gothic.otf);
+    
+}
+
+@font-face {
+    font-family: sanguine;
+    src: url(/fonts/sanguine_frost/Sanguine\ Frost.ttf);
+    
+}
+
+@font-face {
+    font-family: scumz;
+    src: url(/fonts/scumz_metal/SCUMZ\ METAL.ttf);
+    
+}
+
+@font-face {
+    font-family: zeus;
+    src: url(/fonts/zeus_borne/Zeus\ Borne.otf);
+    
+}
+
+@font-face {
+    font-family: ashborn;
+    src: url(/fonts/ashborn/Ashborn.otf);
+}
+
+@font-face {
+    font-family: bero;
+    src: url(/fonts/berosong/Berosong-Regular.ttf);
+}
+
+@font-face {
+    font-family: megas;
+    src: url(/fonts/megasord/Megasord-Regular.ttf);
+}
+
+@font-face {
+    font-family: morveth;
+    src: url(/fonts/morveth/Morveth.ttf);
+}
+
+:root {
+
+    --coal: black;
+    --w: white;
+    --lablu: #23CDB9;
+    --ljuvablå: #52FFD7;
+    --roslila: #D372DB;
+    --lila: #A02DFE;
+    --orangutang: #FFAE04;
+
+}
+
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container {
+    /* background-image: url(/img/spotlight_straight.jpg); */
+    /* background-position: cover; */
+   
+    background-image: url(/img/spotlight_straight.jpg);
+    background-size: contain;
+    display: grid;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    
+    
+    grid-template-areas:
+    '. . . . . . .'
+    'hd hd hd . nav nav .'
+    '. . . . . . .'
+    '. . main main main . .'
+    '. . . . . . .'
+    '. . footer footer footer . .'
+    ;
+    grid-template-columns: 1fr 2fr 2.5fr 0.5fr 10.75fr 2fr 1fr;
+    grid-template-rows:
+    2%
+    10%
+    5%
+    60%
+    10%
+    13%
+    ;
+
+}
+
+
+header {
+    grid-area: hd;
+    display: flex;
+    /* background-color: var(--coal); */
+    /* backdrop-filter: blur(30px); */
+    /* opacity: 1.0; */
+    
+   
+    border-radius: 50px;
+    position: relative;
+    margin-left: 15px;
+    width: 22.5rem;
+    
+    /* backdrop-filter: blur(2px);
+     */
+    
+    
+
+    
+
+
+}
+
+.header-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+    
+/* header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    filter: blur(30px);
+    box-shadow: 0 0 15px var(--lablu);
+    background-color: var(--coal);
+    z-index: 0;
+    border-radius: 50px;
+    
+}
+     */
+
+
+
+#logo {
+
+    
+    position: absolute;
+    width: 250px;
+    height: 150px;
+    margin-top: -2rem;
+    margin-left: -42px;
+    z-index: 10;
+    
+    /* filter: drop-shadow(4px); */
+    
+
+    
+    
+    
+    
+    
+    
+}
+
+header h1 {
+
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+    
+    font-size: 2rem;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 155px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    
+    
+    
+    
+    
+    
+    a:link {
+        text-decoration: none;
+        color: var(--w);
+
+        
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
+    
+    a:visited {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
+
+
+}
+
+nav {
+    grid-area: nav;
+    display: flex;
+    border-radius: 50px;
+    position: relative;
+    align-items: center;
+    margin-left: 10px;
+    width: 50rem;
+
+}
+
+.nav-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+    
+    
+}
+
+nav .a1 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 25px;
+    
+   
+    
+    
+
+
+}
+
+nav .a2 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 150px;
+    
+   
+    
+    
+
+
+}
+
+nav .a3 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 275px;
+    
+   
+    
+    
+
+
+}
+
+main {
+    grid-area: main;
+    border-radius: 50px;
+    position: relative;
+    justify-content: center;
+    margin-left: -50px;
+   
+    
+    
+}
+
+.main-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+
+#bassquakebig {
+
+    width: 500px;
+    height: 250px;
+    margin-left: 215px;
+    
+}
+
+main h1 {
+    
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+
+    font-size: 2rem;
+    justify-content: center;
+    
+    margin-left: 75px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    z-index: 1;
+}
+
+main h1 span {
+    opacity: 1;
+    font-family: arial, sans-serif;
+}
+
+main h2 {
+    
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+    
+    font-size: 1rem;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 75px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    z-index: 1;
+}
+
+footer {
+    grid-area: footer;
+    border-radius: 50px 50px 0px 0px;
+    position: relative;
+
+
+}
+
+.footer-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

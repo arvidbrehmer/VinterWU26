@@ -1,3 +1,26 @@
+/* Här skrivs all din CSS */
+
+/* personal fav fonts:
+    amazdoom
+    horizon
+    buffied
+
+    blackletter
+    kingdom_hearts
+    legrunes
+    namistre
+    caledonia
+    sanguine
+    zeus
+
+ACCEPTABLE
+    death_mohawk
+
+
+     */
+
+/* custom fonts */
+
 @font-face {
     font-family: amazdoom;
     src: url(/fonts/amazdoom/AmazDooMLeft.ttf);
@@ -122,44 +145,273 @@
 
 :root {
 
-    --coal: black; /* RGB 0, 0, 0 */
-    --w: white; /* RGB 255, 255, 255 */
-    --lablu: #23cdb9; /* RGB 35, 205, 185 */
-    --ljuvablå: #52ffd7; /* RGB 82, 255, 215 */
-    --roslila: #d372db; /* RGB 211, 114, 219 */
-    --lila: #a02dfe; /* 160, 45, 254 */
-    --orangutang: #ffae04; /* RGB 255, 174, 4 */
+    --coal: black;
+    --w: white;
+    --lablu: #23CDB9;
+    --ljuvablå: #52FFD7;
+    --roslila: #D372DB;
+    --lila: #A02DFE;
+    --orangutang: #FFAE04;
 
 }
-
-
 
 * {
 
-    /* background-image: url(/img/spotlight_straight.jpg);
-    background-size: contain; */
-
     margin: 0;
-    box-sizing: border-box;
     padding: 0;
 }
 
-body {
-    background: var(--coal);
-}
 
 
 .container {
-    display: flex;
-    justify-content: center;
-    min-height: 100vh;
-    min-width: 100vw;
-     background-image: url(/img/spotlight_straight.jpg);
-     background-size: contain;
-    /* flex-wrap: wrap; */
+    /* background-image: url(/img/spotlight_straight.jpg); */
+    /* background-position: cover; */
+   
+    background-image: url(/img/spotlight_straight.jpg);
+    background-size: contain;
+    display: grid;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
     
+    grid-template-areas:
+    '. . . . . . .'
+    'hd hd hd . nav nav .'
+    '. . . . . . .'
+    '. main main main main main .'
+    '. . . . . . .'
+    '. . footer footer footer . .'
+    ;
+    grid-template-columns: 1fr 2fr 2.5fr 0.5fr 10.75fr 2fr 1fr;
+    grid-template-rows:
+    2%
+    10%
+    5%
+    60%
+    10%
+    13%
+    ;
 
 }
+
+header {
+    grid-area: hd;
+    display: flex;
+    /* background-color: var(--coal); */
+    /* backdrop-filter: blur(30px); */
+    /* opacity: 1.0; */
+    
+   
+    border-radius: 50px;
+    position: relative;
+    margin-left: 15px;
+    width: 22.5rem;
+    
+    /* backdrop-filter: blur(2px);
+     */
+    
+    
+
+    
+
+
+}
+
+.header-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+    
+/* header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    filter: blur(30px);
+    box-shadow: 0 0 15px var(--lablu);
+    background-color: var(--coal);
+    z-index: 0;
+    border-radius: 50px;
+    
+}
+     */
+
+
+
+#logo {
+
+    
+    position: absolute;
+    width: 250px;
+    height: 150px;
+    margin-top: -2rem;
+    margin-left: -42px;
+    z-index: 10;
+    
+    /* filter: drop-shadow(4px); */
+    
+
+    
+    
+    
+    
+    
+    
+}
+
+header h1 {
+
+    letter-spacing: 0.2rem;
+    font-family: blackletter;
+    
+    font-size: 2rem;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 155px;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: relative;
+    
+    
+    
+    
+    
+    
+    a:link {
+        text-decoration: none;
+        color: var(--w);
+
+        
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
+    
+    a:visited {
+        text-decoration: none;
+        color: var(--lablu);
+
+    }
+
+
+}
+
+nav {
+    grid-area: nav;
+    display: flex;
+    border-radius: 50px;
+    position: relative;
+    align-items: center;
+    margin-left: 17.5px;
+    width: 50rem;
+
+
+}
+
+.nav-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+    
+    
+}
+
+nav .a1 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 25px;
+    
+   
+    
+    
+
+
+}
+
+nav .a2 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 150px;
+    
+   
+    
+    
+
+
+}
+
+nav .a3 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 275px;
+    
+   
+    
+    
+
+
+}
+
+main {
+    grid-area: main;
+    display: flex;
+    border-radius: 50px;
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+   
+    
+    
+}
+
+/* .main-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+} */
 
 .card {
     display: flex;
@@ -168,7 +420,7 @@ body {
     align-items: center;
     backdrop-filter: blur(20px);
     background-color: rgba(69, 69, 107, 0.25);
-    width: 270px;
+    width: 150px;
     height: 400px;
     margin: 10px;
     border-radius: 15px;
@@ -183,13 +435,17 @@ body {
 .card-image {
 
     background-color: var(--lablu);
-    height: 150px;
-    width: 150px;
+    min-height: 100px;
+    min-width: 100px;
+    max-height: 100px;
+    max-width: 100px;
+    margin: 50px;
     /* margin-top: 10px;
     margin-left: 30px; */
     margin-bottom: 15px;
     background-size: cover;
     border-radius: 50%;
+    position: relative;
     
 
 }
@@ -230,3 +486,45 @@ body {
     
 
 }
+
+
+footer {
+    grid-area: footer;
+    border-radius: 50px 50px 0px 0px;
+    position: relative;
+
+
+}
+
+.footer-bg {
+
+    filter: blur(3px);
+    box-shadow: 0 0 15px var(--lablu);
+    -webkit-filter: blur(3px);
+    background-color: var(--coal);
+    z-index: 0;
+    position: absolute;
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

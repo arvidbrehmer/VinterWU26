@@ -1,0 +1,232 @@
+@font-face {
+    font-family: amazdoom;
+    src: url(/fonts/amazdoom/AmazDooMLeft.ttf);
+
+}
+
+@font-face {
+    font-family: barbarian;
+    src: url(/fonts/barbarian/Barbarian.ttf);
+    
+}
+
+@font-face {
+    font-family: horizon;
+    src: url(/fonts/beside_horizon/Beside\ Horizon.otf);
+    
+}
+
+@font-face {
+    font-family: buffied;
+    src: url(/fonts/buffied/BUFFIED_.TTF);
+    
+}
+
+@font-face {
+    font-family: death_mohawk;
+    src: url(/fonts/death_mohawk/DeathMohawk_PERSONAL_USE_ONLY.otf);
+    
+}
+
+@font-face {
+    font-family: evanescent;
+    src: url(/fonts/evanescent/evanescent.ttf);
+    
+}
+
+@font-face {
+    font-family: faith;
+    src: url(/fonts/faith_collapsing/Faith\ Collapsing.ttf);
+    
+}
+
+@font-face {
+    font-family: gothix;
+    src: url(/fonts/gothix_fate/Gothix\ Fate.ttf);
+    
+}
+
+@font-face {
+    font-family: grinddeath;
+    src: url(/fonts/grindanddeath/GrindAndDeath_Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: blackletter;
+    src: url(/fonts/horst_blackletter/Horst\ Blackletter\ Demo.ttf);
+    
+}
+
+@font-face {
+    font-family: kingdom_hearts;
+    src: url(/fonts/kingdom_hearts/Kingdom_Hearts_Font.ttf);
+    
+}
+
+@font-face {
+    font-family: legrunes;
+    src: url(/fonts/legendary_runes/Legendary\ Runes\ Free\ Trial.woff2);
+    
+}
+
+@font-face {
+    font-family: namistre;
+    src: url(/fonts/namistre/Namistre.ttf);
+    
+}
+
+@font-face {
+    font-family: caledonia;
+    src: url(/fonts/new_caledonia_gothic/New\ Caledonia\ Gothic.otf);
+    
+}
+
+@font-face {
+    font-family: sanguine;
+    src: url(/fonts/sanguine_frost/Sanguine\ Frost.ttf);
+    
+}
+
+@font-face {
+    font-family: scumz;
+    src: url(/fonts/scumz_metal/SCUMZ\ METAL.ttf);
+    
+}
+
+@font-face {
+    font-family: zeus;
+    src: url(/fonts/zeus_borne/Zeus\ Borne.otf);
+    
+}
+
+@font-face {
+    font-family: ashborn;
+    src: url(/fonts/ashborn/Ashborn.otf);
+}
+
+@font-face {
+    font-family: bero;
+    src: url(/fonts/berosong/Berosong-Regular.ttf);
+}
+
+@font-face {
+    font-family: megas;
+    src: url(/fonts/megasord/Megasord-Regular.ttf);
+}
+
+@font-face {
+    font-family: morveth;
+    src: url(/fonts/morveth/Morveth.ttf);
+}
+
+:root {
+
+    --coal: black; /* RGB 0, 0, 0 */
+    --w: white; /* RGB 255, 255, 255 */
+    --lablu: #23cdb9; /* RGB 35, 205, 185 */
+    --ljuvablå: #52ffd7; /* RGB 82, 255, 215 */
+    --roslila: #d372db; /* RGB 211, 114, 219 */
+    --lila: #a02dfe; /* 160, 45, 254 */
+    --orangutang: #ffae04; /* RGB 255, 174, 4 */
+
+}
+
+
+
+* {
+
+    /* background-image: url(/img/spotlight_straight.jpg);
+    background-size: contain; */
+
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body {
+    background: var(--coal);
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    min-width: 100vw;
+     background-image: url(/img/spotlight_straight.jpg);
+     background-size: contain;
+    /* flex-wrap: wrap; */
+    
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(20px);
+    background-color: rgba(69, 69, 107, 0.25);
+    width: 270px;
+    height: 400px;
+    margin: 10px;
+    border-radius: 15px;
+    
+    
+
+    .card:hover {
+        color: var(--coal); /* PLACEHOLDER */
+    }
+}
+
+.card-image {
+
+    background-color: var(--lablu);
+    height: 150px;
+    width: 150px;
+    /* margin-top: 10px;
+    margin-left: 30px; */
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 50%;
+    
+
+}
+
+.artist-1 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+    
+
+}
+
+.artist-2 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+
+}
+
+.artist-3 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+
+}
+
+.artist-4 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+
+}
+
+.artist-5 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+
+}
+
+.artist-6 {
+    background-image: url(/img/spotlight_straight.jpg);
+    
+
+}

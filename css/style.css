@@ -170,8 +170,8 @@ ACCEPTABLE
     background-image: url(/img/spotlight_straight.jpg);
     background-size: contain;
     display: grid;
-    min-height: 100vh;
-    min-width: 100vw;
+    height: 100vh;
+    width: 100%;
     overflow: hidden;
     
     
@@ -195,6 +195,7 @@ ACCEPTABLE
 
 }
 
+
 header {
     grid-area: hd;
     display: flex;
@@ -206,6 +207,7 @@ header {
     border-radius: 50px;
     position: relative;
     margin-left: 15px;
+    width: 22.5rem;
     
     /* backdrop-filter: blur(2px);
      */
@@ -318,7 +320,7 @@ nav {
     position: relative;
     align-items: center;
     margin-left: 10px;
-
+    width: 50rem;
 
 }
 
@@ -389,7 +391,7 @@ main {
     border-radius: 50px;
     position: relative;
     justify-content: center;
-    margin-left: -40px;
+    margin-left: -50px;
    
     
     
@@ -414,7 +416,7 @@ main {
 
     width: 500px;
     height: 250px;
-    margin-left: 198px;
+    margin-left: 215px;
     
 }
 
