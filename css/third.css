@@ -172,16 +172,17 @@ ACCEPTABLE
     display: grid;
     min-height: 100vh;
     min-width: 100vw;
+    overflow: hidden;
     
     grid-template-areas:
     '. . . . . . .'
     'hd hd hd . nav nav .'
     '. . . . . . .'
-    '. . main main main . .'
+    'main main main main main main main'
     '. . . . . . .'
     '. . footer footer footer . .'
     ;
-    grid-template-columns: 1fr 2fr 2.5fr 0.5fr 11fr 2fr 1fr;
+    grid-template-columns: 1.3fr 2fr 2.5fr 0.5fr 11fr 2fr 1fr;
     grid-template-rows:
     2%
     10%
@@ -203,6 +204,7 @@ header {
    
     border-radius: 50px;
     position: relative;
+    margin-left: 15px;
     
     /* backdrop-filter: blur(2px);
      */
@@ -380,16 +382,20 @@ nav .a3 {
 
 }
 
-/* main {
+main {
     grid-area: main;
+    display: flex;
     border-radius: 50px;
     position: relative;
+    flex-wrap: wrap;
+    justify-content: center;
+    
    
     
     
 }
 
-.main-bg {
+/* .main-bg {
 
     filter: blur(3px);
     box-shadow: 0 0 15px var(--lablu);
@@ -411,7 +417,7 @@ nav .a3 {
     align-items: center;
     backdrop-filter: blur(20px);
     background-color: rgba(69, 69, 107, 0.25);
-    width: 270px;
+    width: 150px;
     height: 400px;
     margin: 10px;
     border-radius: 15px;
@@ -426,13 +432,17 @@ nav .a3 {
 .card-image {
 
     background-color: var(--lablu);
-    height: 150px;
-    width: 150px;
+    min-height: 100px;
+    min-width: 100px;
+    max-height: 100px;
+    max-width: 100px;
+    margin: 50px;
     /* margin-top: 10px;
     margin-left: 30px; */
     margin-bottom: 15px;
     background-size: cover;
     border-radius: 50%;
+    position: relative;
     
 
 }
