@@ -206,8 +206,7 @@ header {
    
     border-radius: 50px;
     position: relative;
-    margin-left: 15px;
-    width: 22.5rem;
+    
     
     /* backdrop-filter: blur(2px);
      */
@@ -319,8 +318,7 @@ nav {
     border-radius: 50px;
     position: relative;
     align-items: center;
-    margin-left: 10px;
-    width: 50rem;
+    
 
 }
 
@@ -342,8 +340,8 @@ nav {
 }
 
 nav .a1 {
-    color: var(--lablu);
-    text-shadow: 0 0 15px var(--lablu);
+    color: var(--lila);
+    text-shadow: 0 0 15px var(--lila);
     position: absolute;
     z-index: 1;
     text-decoration: none;

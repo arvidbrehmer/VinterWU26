@@ -204,8 +204,7 @@ header {
    
     border-radius: 50px;
     position: relative;
-    margin-left: 15px;
-    width: 22.5rem;
+    
     
     /* backdrop-filter: blur(2px);
      */
@@ -317,8 +316,7 @@ nav {
     border-radius: 50px;
     position: relative;
     align-items: center;
-    margin-left: 17.5px;
-    width: 50rem;
+    
 
 
 }
