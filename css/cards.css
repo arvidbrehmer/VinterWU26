@@ -423,6 +423,7 @@ main {
     margin: 10px;
     border-radius: 15px;
     overflow: hidden;
+
     
     
 
@@ -445,44 +446,134 @@ main {
     background-size: cover;
     border-radius: 50%;
     position: relative;
+    /* box-shadow: 0 0 15px var(--lablu); */
+    z-index: 10;
+    
     
 
 }
 
+/* .card h1 {
+
+    font-size: 2rem;
+} */
+
+.card h2 {
+
+    font-size: 1.2rem;
+    text-shadow: 0 0 20px var(--w);
+    z-index: 10;
+}
+
+.card h3 {
+
+    font-size: 1.5rem;
+    z-index: 10;
+}
+
+.liladiv {
+    color: var(--lila);
+    text-shadow: 0 0 8px var(--lila);
+
+}
+
+.orangutangu {
+    color: var(--orangutang);
+    text-shadow: 0 0 8px var(--orangutang);
+
+}
+
+.blåblå {
+    color: var(--lablu);
+    text-shadow: 0 0 8px var(--lablu);
+
+}
+
+.card1 {
+
+    box-shadow: 0 0 15px var(--lila);
+}
+
+.card2 {
+
+    box-shadow: 0 0 15px var(--orangutang);
+}
+
+.card3 {
+
+    box-shadow: 0 0 15px var(--lablu);
+}
+
+.card4 {
+
+    box-shadow: 0 0 15px var(--lablu);
+}
+
+.card5 {
+
+    box-shadow: 0 0 15px var(--orangutang);
+}
+
+.card6 {
+
+    box-shadow: 0 0 15px var(--lila);
+}
+
+
+
 .artist-1 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_ohne.png);
+
+    background-size: 11rem;
+    background-position: 45%;
+    z-index: 10;
+    box-shadow: 0 0 15px var(--orangutang);
     
 
 }
 
 .artist-2 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_markuslindberg.jpg);
+    background-size: cover;
+    z-index: 10;
+    box-shadow: 0 0 15px var(--lila);
 
 }
 
 .artist-3 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_stamsite.png);
+    background-size: cover;
+    background-position: 45%;
+    z-index: 10;
+    box-shadow: 0 0 15px var(--roslila);
 
 }
 
 .artist-4 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_allard.jpg);
+    background-size: 9rem;
+    background-position: 50%;
+    z-index: 10;
+    box-shadow: 0 0 15px var(--roslila);
 
 }
 
 .artist-5 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_diddy.jpg);
+    background-size: 6rem;
+    background-position: 50%;
+    z-index: 10;
+    box-shadow: 0 0 15px var(--lila);
 
 }
 
 .artist-6 {
-    background-image: url(/img/spotlight_straight.jpg);
-    
+    background-image: url(/img/kortbild_mio.jpg);
+    background-size: 6.5rem;
+    background-position: 50%;
+
+    z-index: 10;
+    box-shadow: 0 0 15px var(--orangutang);
 
 }
 
