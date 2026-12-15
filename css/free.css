@@ -415,30 +415,135 @@ main {
     height: 200px;
     
     
+    
 
 }
 
 .card1 {
     border-radius: 50px 0 0 0;
     box-shadow: 0 0 20px var(--lila);
+    overflow: hidden;
+}
+
+.card1 h1 {
+
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.50);
+    margin-top: 10rem;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    color: var(--w);
+    
 }
 
 .card2 {
     border-radius: 0 50px 0 0;
     box-shadow: 0 0 20px var(--orangutang);
+    overflow: hidden;
 }
+
+.card2 h1 {
+
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.50);
+    margin-top: 10rem;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    color: var(--w);
+    
+}
+
 
 .card3 {
     border-radius: 0 0 0 50px;
     box-shadow: 0 0 20px var(--orangutang);
+    overflow: hidden;
+}
+
+.card3 h1 {
+
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.50);
+    margin-bottom: 10rem;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    color: var(--w);
+    
+
+    
 }
 
 .card4 {
     border-radius: 0 0 50px 0;
     box-shadow: 0 0 20px var(--lila);
+    overflow: hidden;
 }
 
+.card4 h1 {
 
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.50);
+    margin-bottom: 10rem;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+    color: var(--w);
+    
+}
+
+.card-image-top {
+    
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    position: absolute;
+    z-index: 2;
+}
+
+.card-image-bot {
+    background-color: var(--lablu);
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    position: absolute;
+    z-index: 2;
+    
+}
+
+.scen-1 {
+
+    background-image: url(/img/scene_scandinavium.jpg);
+    background-size: stretch;
+    background-position: 30%;
+    
+}
+
+.scen-2 {
+
+    background-image: url(/img/scene_stereomadness.jpg);
+    background-size: stretch;
+    background-position: 30%;
+    
+}
+
+.scen-3 {
+
+    background-image: url(/img/scene_tomorrowland.jpg);
+    background-size: stretch;
+    background-position: 10%;
+    
+}
+
+.scen-4 {
+
+    background-image: url(/img/scene_edclasvegas.jpg);
+    background-size: stretch;
+    background-position: 5%;
+    
+}
 
 footer {
     grid-area: footer;
