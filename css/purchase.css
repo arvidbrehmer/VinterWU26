@@ -424,10 +424,14 @@ main {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    backdrop-filter: blur(20px);
     background-color: rgba(69, 69, 107, 0.25);
-    width: 450px;
-    height: 200px;
+    width: 200px;
+    height: 450px;
+    margin: 10px;
+    position: relative;
+    
+    
+    
     
     
     
@@ -435,8 +439,8 @@ main {
 }
 
 .card1 {
-    border-radius: 50px 0 0 0;
-    box-shadow: 0 0 20px var(--lila);
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 0 20px var(--ljuvablå);
     overflow: hidden;
 }
 
@@ -444,17 +448,26 @@ main {
 
     backdrop-filter: blur(8px);
     background-color: rgba(0, 0, 0, 0.50);
-    margin-top: 10rem;
+    margin-bottom: 23rem;
     width: 100%;
-    text-align: center;
     z-index: 3;
+    
+    
+}
+
+.card1 h2 {
+
+    position: absolute;
     color: var(--w);
+    font-size: 1.4rem;
+    z-index: 4;
+    margin-top: 1.5rem;
     
 }
 
 .card2 {
-    border-radius: 0 50px 0 0;
-    box-shadow: 0 0 20px var(--orangutang);
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 0 20px var(--roslila);
     overflow: hidden;
 }
 
@@ -462,18 +475,27 @@ main {
 
     backdrop-filter: blur(8px);
     background-color: rgba(0, 0, 0, 0.50);
-    margin-top: 10rem;
+    margin-bottom: 23rem;
     width: 100%;
-    text-align: center;
     z-index: 3;
     color: var(--w);
+}
+
+.card2 h2 {
+
+    position: absolute;
+    color: var(--w);
+    font-size: 1.4rem;
+    z-index: 4;
+    margin-top: 1rem;
+    text-align: center;
     
 }
 
 
 .card3 {
-    border-radius: 0 0 0 50px;
-    box-shadow: 0 0 20px var(--orangutang);
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 0 20px var(--roslila);
     overflow: hidden;
 }
 
@@ -481,19 +503,27 @@ main {
 
     backdrop-filter: blur(8px);
     background-color: rgba(0, 0, 0, 0.50);
-    margin-bottom: 10rem;
-    width: 100%;
-    text-align: center;
+    margin-bottom: 23rem;
+    width: 100%; 
     z-index: 3;
     color: var(--w);
-    
+
 
     
 }
 
+.card3 h2 {
+
+    position: absolute;
+    color: var(--w);
+    font-size: 1.4rem;
+    z-index: 4;
+    margin-top: 1.5rem;
+}
+
 .card4 {
-    border-radius: 0 0 50px 0;
-    box-shadow: 0 0 20px var(--lila);
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 0 20px var(--ljuvablå);
     overflow: hidden;
 }
 
@@ -501,62 +531,178 @@ main {
 
     backdrop-filter: blur(8px);
     background-color: rgba(0, 0, 0, 0.50);
-    margin-bottom: 10rem;
+    margin-bottom: 23rem;
     width: 100%;
-    text-align: center;
     z-index: 3;
     color: var(--w);
+
     
 }
 
-.card-image-top {
+.card4 h2 {
+
+    position: absolute;
+    color: var(--w);
+    font-size: 1.4rem;
+    z-index: 4;
+    margin-top: 1.5rem;
+}
+
+.purchase1 {
+
+    position: absolute;
+    z-index: 6;
+    margin-top: 24rem;
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    text-decoration: none;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.purchase1:link {
+
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 15px var(--w);
+    
+    
+}
+
+.purchase1:hover {
+
+    transform: scale(1.2);
+}
+
+.purchase2 {
+
+    position: absolute;
+    z-index: 6;
+    margin-top: 24rem;
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    text-decoration: none;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.purchase2:link {
+
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 15px var(--w);
+    
+}
+
+.purchase2:hover {
+
+    transform: scale(1.2);
+}
+
+.purchase3 {
+
+    position: absolute;
+    z-index: 6;
+    margin-top: 24rem;
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    text-decoration: none;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.purchase3:link {
+
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 15px var(--w);
+    
+}
+
+.purchase3:hover {
+
+    transform: scale(1.2);
+}
+
+.purchase4 {
+
+    position: absolute;
+    z-index: 6;
+    margin-top: 24rem;
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    text-decoration: none;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.purchase4:link {
+
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 15px var(--w);
+    
+}
+
+.purchase4:hover {
+
+    transform: scale(1.2);
+}
+
+
+.card-image {
     
     height: 100%;
     width: 100%;
     background-size: cover;
     position: absolute;
-    z-index: 2;
 }
 
-.card-image-bot {
-    background-color: var(--lablu);
-    height: 100%;
-    width: 100%;
-    background-size: cover;
-    position: absolute;
-    z-index: 2;
-    
-}
 
-.scen-1 {
+
+.buy-1 {
 
     background-image: url(/img/scene_scandinavium.jpg);
-    background-size: stretch;
-    background-position: 30%;
+    background-size: stetch;
+    background-position: 50%;
+    
+
+    
     
 }
 
-.scen-2 {
+.buy-2 {
 
     background-image: url(/img/scene_stereomadness.jpg);
     background-size: stretch;
-    background-position: 30%;
+    background-position: 50%;
+    
     
 }
 
-.scen-3 {
+.buy-3 {
 
     background-image: url(/img/scene_tomorrowland.jpg);
     background-size: stretch;
-    background-position: 10%;
+    background-position: 46%;
+   
     
 }
 
-.scen-4 {
+.buy-4 {
 
     background-image: url(/img/scene_edclasvegas.jpg);
     background-size: stretch;
-    background-position: 5%;
+    background-position: 50%;
+   
     
 }
 

@@ -530,7 +530,6 @@ main h2 {
     font-size: 1rem;
     font-weight: bold;
     color: var(--w);
-    position: relative;
     text-decoration: none;
     margin-top: 8px;
     margin-left: -10rem;
@@ -558,7 +557,6 @@ main h2 {
     font-size: 1rem;
     font-weight: bold;
     color: var(--w);
-    position: relative;
     text-decoration: none;
     margin-top: 8px;
     margin-left: 10rem;
