@@ -152,6 +152,7 @@ ACCEPTABLE
     --roslila: #D372DB;
     --lila: #A02DFE;
     --orangutang: #FFAE04;
+    --lablu-darker: #1aa393;
 
 }
 
@@ -384,6 +385,21 @@ nav .a3 {
 
 }
 
+nav .a4 {
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    position: absolute;
+    z-index: 1;
+    text-decoration: none;
+    margin-left: 400px;
+    
+   
+    
+    
+
+
+}
+
 main {
     grid-area: main;
     border-radius: 50px;
@@ -415,6 +431,7 @@ main {
     width: 500px;
     height: 250px;
     margin-left: 215px;
+    margin-top: -15px;
     
 }
 
@@ -423,10 +440,11 @@ main h1 {
     letter-spacing: 0.2rem;
     font-family: blackletter;
 
-    font-size: 2rem;
+    font-size: 1.5rem;
     justify-content: center;
     
     margin-left: 75px;
+    margin-top: -1.7rem;
     color: var(--lablu);
     text-shadow: 0 0 15px var(--lablu);
     position: relative;
@@ -445,13 +463,150 @@ main h2 {
     
     font-size: 1rem;
     justify-content: center;
-    margin-top: 20px;
-    margin-left: 75px;
-    color: var(--lablu);
-    text-shadow: 0 0 15px var(--lablu);
+    margin-top: 95px;
+    margin-left: 16rem;
+    color: var(--lablu-darker);
+    text-shadow: 0 0 15px var(--lablu-darker);
     position: relative;
     z-index: 1;
 }
+
+.buybutton {
+
+    /* font-size: 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--lablu);
+    text-shadow: 0 0 15px var(--lablu);
+    z-index: 2; */
+
+    
+    /* font-family: blackletter; */
+    display: flex;
+    width: 230px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--w);
+    position: relative;
+    text-decoration: none;
+    margin-top: 15px;
+    margin-left: 20rem;
+    padding: 1.2rem 1.2rem;
+    border-radius: 50px;
+    position: absolute;
+
+}
+
+.buybutton:link {
+            
+    background-color: var(--lablu);
+    box-shadow: 0 0 15px var(--lablu);
+    z-index: 2;
+
+}
+
+.buybutton:hover {
+            
+    background-color: var(--lila);
+    box-shadow: 0 0 15px var(--lila);
+    transform: scale(1.2);
+    
+    z-index: 11;
+
+}
+
+.buttons {
+
+    display: flex;
+    justify-content: center;
+    margin-left: -1rem;
+    
+    
+}
+
+.cardsbutton {
+
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    position: relative;
+    text-decoration: none;
+    margin-top: 8px;
+    margin-left: -10rem;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    position: absolute;
+    text-align: center;
+}
+
+.cardsbutton:link {
+
+    background-color: var(--lablu);
+    
+}
+
+.cardsbutton:hover {
+
+    background-color: var(--lila);
+    transform: scale(1.1);
+}
+
+.scenebutton {
+
+    width: 110px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--w);
+    position: relative;
+    text-decoration: none;
+    margin-top: 8px;
+    margin-left: 10rem;
+    padding: 1rem 1rem;
+    border-radius: 50px;
+    position: absolute;
+    text-align: center;
+}
+
+.scenebutton:link {
+
+    background-color: var(--lablu);
+}
+
+.scenebutton:hover {
+
+    background-color: var(--lila);
+    transform: scale(1.1);
+}
+
+    
+    
+
+
+/* .buybutton-bg {
+
+    /* background-color: var(--lablu); */
+    /* width: 250px;
+    height: 80px;
+    border-radius: 50px;
+    display: flex; */
+
+    /* .buybutton-bg:link {
+        background-color: var(--lablu);
+    }
+
+    .buybutton-bg:hover {
+        background-color: var(--lila);
+    }
+
+    .buybutton-bg:clicked {
+        background-color: var(--lablu);
+    } */
+    
+    
+    
+/* }
+*/
 
 footer {
     grid-area: footer;
